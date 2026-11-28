@@ -1,7 +1,7 @@
 GO ?= go
 TAGS_TEST := testing no_ui
 
-# Release settings. Override on the command line, e.g.  make release VERSION=0.1.1
+# Release settings. Override on the command line, e.g.  make release VERSION=0.1.2
 REGISTRY ?= seoulorigin
 VERSION ?= 0.1.2
 PLATFORMS ?= linux/amd64,linux/arm64
