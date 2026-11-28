@@ -153,8 +153,8 @@ Images are built with `docker buildx`, so any machine with Docker can build them
 docker login
 helm registry login registry-1.docker.io -u <your-docker-hub-user>
 
-make release VERSION=0.1.1                      # images for amd64 + arm64, then the chart
-make release VERSION=0.1.1 REGISTRY=<your-user>  # publish under your own account instead
+make release VERSION=0.1.2                      # images for amd64 + arm64, then the chart
+make release VERSION=0.1.2 REGISTRY=<your-user>  # publish under your own account instead
 ```
 
 The chart version and the image tag are the same number, so a user who installs chart `0.1.1` always gets images `0.1.1`. Use a new version for every release; reusing a tag keeps nodes on the old image. `make images` builds for this machine only and loads the result into the local Docker, which is enough to try a change.
