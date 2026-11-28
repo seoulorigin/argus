@@ -153,8 +153,8 @@ make helm-lint
 docker login
 helm registry login registry-1.docker.io -u <Docker-Hub-사용자>
 
-make release VERSION=0.1.1                      # amd64 + arm64 이미지, 그다음 차트
-make release VERSION=0.1.1 REGISTRY=<내-계정>    # 내 계정으로 게시하려면
+make release VERSION=0.1.2                      # amd64 + arm64 이미지, 그다음 차트
+make release VERSION=0.1.2 REGISTRY=<내-계정>    # 내 계정으로 게시하려면
 ```
 
 차트 버전과 이미지 태그가 같은 숫자라서, 차트 `0.1.1`을 설치하면 항상 이미지 `0.1.1`을 받습니다. 릴리스마다 새 버전을 쓰세요. 같은 태그를 다시 쓰면 노드가 옛 이미지를 그대로 씁니다. `make images`는 이 머신용 이미지만 만들어 로컬 Docker에 올리므로, 변경을 시험해 보기에 충분합니다.
